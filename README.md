@@ -103,3 +103,5 @@
 ---
 
 📫 **联系邮箱**：`zpxu#fudan.edu.cn`（请将 `#` 替换为 `@`） · 🌐 **作品集总门户**：[https://bennix.github.io/](https://bennix.github.io/)
+
+[MITNC-1.0](LICENSE) · [Independent work by bennix only / 仅限 bennix 可独立授权的原创内容](LICENSING.md)
